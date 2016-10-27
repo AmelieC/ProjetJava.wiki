@@ -1,3 +1,3 @@
-Welcome to the ProjetJava wiki!
+Pacific's mysteries
 
-This is a Java Project made for school. We are going to create a Bataille Naval. 
+"Dans les eaux troubles du pacifique, vos navires font route vers l'inconnu alors que l'ennemi rôde, déterminé à ne pas vous laisser poursuivre votre voyage. Ce sera à vous d'établir une stratégie pour affirmer votre suprématie en ces temps rudes..."
