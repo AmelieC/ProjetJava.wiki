@@ -4,3 +4,5 @@
 
 
 
+[UML1](https://github.com/superuserC/ProjetJava/blob/master/UML1.png)
+[UML2](https://github.com/superuserC/ProjetJava/blob/master/UML2.png)
