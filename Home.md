@@ -4,5 +4,6 @@ Pacific's mysteries
 
 
 
-![](/Users/ameliecourtin/Desktop/UML_Pacific's Mysteries_groupe18.png)
+
+![](/Users/ameliecourtin/Desktop/UML_Pacific's Mysteries_groupe18-1.jpg)
 
