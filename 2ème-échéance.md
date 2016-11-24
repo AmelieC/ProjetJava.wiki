@@ -5,5 +5,6 @@ Création des classes: Bateau, Case (M), CasesEnTete (F), CaseJeu (F), GrilleMak
 
 Creation d'une classe et son test.
 
+Conversion de notre travail déjà réalisé en format MVC
 
 
