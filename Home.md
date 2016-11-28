@@ -3,4 +3,4 @@
 "Dans les eaux troubles du pacifique, vos navires font route vers l'inconnu alors que l'ennemi rôde, déterminé à ne pas vous laisser poursuivre votre voyage. Ce sera à vous d'établir une stratégie pour affirmer votre suprématie en ces temps sombres…"
 
 
-<img src="ProjetJava/final.jpg" alt="Model UML" width="100%">
+<img src="https://github.com/AmelieC/ProjetJava/blob/master/final.jpg" alt="Pacific's Mysteries" width="100%">
