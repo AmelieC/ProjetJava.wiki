@@ -10,14 +10,10 @@ Nous avons mis une grosse semaine à avoir quelque chose de fonctionnel en MVC.
 Une fois cette étape passé, nous nous sommes attaqué à la partie réseau.Nous avons commencé par refaire l'exercice du tp puis nous avons fait de la même manière pour notre projet.Cette étape ne nous a pas pris beaucoup de temps, à peu près une journée.
 
 
-L'autre partie qui nous à pris beaucoup fût l'implémentationn de l'interface graphique .
-
-
-Création de l'UML et le début du travail. 
+L'autre partie qui nous à pris beaucoup fût l'implémentationn de l'interface graphique . Ce qui nous a pris du temps était tout les petits détails qui nécessitaient qu'on se documente pas mal pour comprendre le fonctionnement, ou encore les petites erreurs qui font que rien ne marche mais qui prennent un temps fou à être trouvé.
 
 
 
-Création des classes: Bateau, Case (M), CasesEnTete (F), CaseJeu (F), GrilleMaker, GrilleJeu (M), GrillePropre (F), GrilleCible (F), Joueur et Main.
 
 
 
