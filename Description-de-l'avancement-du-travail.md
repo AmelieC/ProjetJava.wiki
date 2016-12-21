@@ -16,6 +16,3 @@ L'autre partie qui nous à pris beaucoup fût l'implémentationn de l'interface 
 
 
 
-
-
-Conversion de notre travail déjà réalisé en format MVC
