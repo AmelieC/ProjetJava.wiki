@@ -3,4 +3,4 @@ J'avais donc un peu d'apprehension pour ce projet.
 Nous avons beaucoup travaillé ensemble à l'école avec d'autre groupe aussi, ce qui m'a permis de poser vraiment toute les questions que j'avais et d'avoir toute l'aide dont j'avais besoin. Kevin et Christophe ( lifenvader )  m'ont vraiment bien aidé et on été très patient.
 Tout au long de l'avancement du projet nous avons travaillé en groupe.
 Je suis contente et très fière que l'on ai pu mener à bien ce projet.
-Notre but était vraiment d'avoir quelque chose de fonctionnel pour le vendredi 23, nous nous sommes donc organisé en fonction, mais nous voulons encore modifier des choses par ailleurs, comme la clarté du code et l'optimisation de l'interface graphique.
+Notre but était vraiment d'avoir quelque chose de fonctionnel pour le vendredi 23, nous nous sommes donc organisé en fonction, mais nous voulons encore modifier des choses par ailleurs, comme la clarté du code, l'optimisation de l'interface graphique et mettre en place certaines règles en plus ( comme un radar qui masquerait certaine case ) .
