@@ -21,7 +21,7 @@ Chaque joueur possède :
 • Un porte-avion(5carreaux) • Un croiseur(4carreaux)
 • Deux cuirassé(3carreaux) • Deux Destroyer(2carreaux) • Un radar(1carreau)
 Les éléments ci-dessus, bien que différents par leur nom ne possèdent aucune fonction particulière. C'est à dire que le porte-avion ne diffère en rien du destroyer si ce n'est le nombre de coups nécessaires pour le détruire.
-Le radar cependant est un peu particulier. En effet, il permet un espace d'ouverture visuelle plus grand de l'écran permettant d'avoir un aperçu sur la bataille. Au fur et à mesure de l'avancement de la partie, le joueur peut gagner des points en fonction des bâtiments qu'il détruit. Ces point lui permettront alors d'acheter des radars pour augmenter sa précision lors des tirs.
+Au fur et à mesure de l'avancement de la partie, le joueur peut gagner des points en fonction des bâtiments qu'il détruit. Ces point lui permettront alors d'acheter des radars pour augmenter sa précision lors des tirs.
 Attention cependant, les radars peuvent être détruits et rapportent beaucoup de points.
 ### Interface console:
 La première version de ce jeu était très rudimentaire. En effet les joueurs s'affrontaient avec, comme seul support, une simple feuille de papier.
