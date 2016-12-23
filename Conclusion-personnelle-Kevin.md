@@ -1,5 +1,5 @@
 Nous voici au terme de plusieurs mois de travail sur notre projet en java et de nombreux points mériteraient d'être discutés dans cette conclusion.
-Le développement d'un logiciel informatiques est une tache qui demande du temps, de la rigueur et du travail. Cette phrase, je pense l'avoir rencontrée ou entendue à de nombreuses reprises or il me semble qu'elle ne m'est jamais parue aussi vraie qu'aujourd'hui.
+Le développement d'un logiciel informatiques est une tâche qui demande du temps, de la rigueur et du travail. Cette phrase, je pense l'avoir rencontrée ou entendue à de nombreuses reprises or il me semble qu'elle ne m'est jamais parue aussi vraie qu'aujourd'hui.
 La première étape de notre projet fut d'abord de déterminer l'application que nous voulions développer. Cette tache, bien qu'à première vue anodine, méritait vraiment que l'on prenne le temps d'étudier toutes les facettes de l'application en anticipant au mieux les problèmes auxquels nous pourrions être confronté. Nous avions bien sur certaines exigences qui nous étaient imposées, il fallait donc trouver un concept qui nous permettait de répondre au mieux à ce qui nous était demandé.
 Je pense que l'idée du bataille navale a permis de constituer un cahier des charges respectant les consignes puisqu'à la base, ce jeu est un jeu de plateau peu dynamique qui se joue à deux !
 
