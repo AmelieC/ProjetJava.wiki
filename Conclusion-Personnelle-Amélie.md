@@ -1,4 +1,5 @@
-Ce projet m'a permis d'apprendre sur beaucoup de point.En arrivant en 2ème année je n'avais jamais codé en java, et j'avais seulement une courte expérience avec le javascript puisque je n'ai commencé la programmation qu'en 1ère année.
+Ce projet m'a permis d'apprendre sur beaucoup de point.
+En effet, en arrivant en 2ème année je n'avais jamais codé en java, et j'avais seulement une courte expérience avec le javascript puisque je n'ai commencé la programmation qu'en 1ère année.
 J'avais donc un peu d'apprehension pour ce projet, maintenant j'ai l'impression que ma faculté à penser mes idées pour le code est plus étoffé, à savoir si une idée et facilement implémentable par exemple...
 
 
