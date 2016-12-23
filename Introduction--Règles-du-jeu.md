@@ -1,4 +1,4 @@
-## Projet de Développement informatique avancé Orienté Applications.
+## Projet de Développement Informatique Avancé Orienté Applications.
 ### Le groupe :
 Amélie Courtin, Kevin Danthine, Juhani Eerola
 ### Notre projet :
