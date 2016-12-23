@@ -3,8 +3,10 @@
 Amélie Courtin, Kevin Danthine, Juhani Eerola
 ### Notre projet :
 Pacific's mysteries
+
 Un jeu de bataille navale en 2D.
-Nous conservons les règles d'origine mais nous rajouterons certaines fonctionnalités supplémentaires.
+
+Nous conservons les règles d'origine.
 ### Le jeu :
 Ce jeu de société se joue à deux, l’un contre l’autre et au tour par tour. Chaque joueur possède un certain nombre de navires, le but étant de faire couler tous les navires de l’adversaire. C’est à la fois un jeu de réflexion et un jeu de hasard.
 ### Déroulement d'une partie :
