@@ -2,9 +2,12 @@ Pacific's Mysteries:
 
 Pour utiliser notre jeu tout d'abord:
     
-    - Telechargez un zip (grâce au download) via notre GitHub dont le lien est : "https://github.com/AmelieC/ProjetJava".
-    - Une fois téléchargé, décompressez le zip et placez le dossier dans votre Workspace éclipse.
+    - Téléchargez un zip (grâce au download) via notre GitHub dont le lien est : "https://github.com/AmelieC/ProjetJava".
+
+    - Une fois téléchargé, décompressez le zip et placez le dossier dans votre Workspace Eclipse.
+
     - Reconstituez les packages dans Eclipse.
+
     - Ensuite, rendez vous avec la console dans le répertoire [votre_workspace_Eclipse]/"Pacific's_mysteries"/bin
     - Lancez le jeu avec la commande "java default_package.Main true 25 25 song"
     - Votre adversaire doit faire de même mais en utilisant le paramètre "false" au lieu de "true"
