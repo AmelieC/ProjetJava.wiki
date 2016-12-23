@@ -1,12 +1,7 @@
-Brouillon
-Nous sommes à la fin du projet 
+Tout au long du projet nous avons fais face à quelques difficultés. Notre organisation au début du projet n'était pas génial et je sens avoir mal participé au projet pendant cette période du projet. Mais heureusement nous nous sommes mieux organisé en échangeant nos numéros de téléphones et en nous donnant des dates et heures précises pendant lesquels nous travaillerons ensemble. 
 
-1) organisation moins bien début (je sens avoir participer moins pendant cette période du projet), beaucoup mieux après (se donner les numéro de téléphones,...)
+J'ai également remarqué que j'ai continuellement sous-estimé le temps que chaque objectifs (MVC, interface graphique, debugging,...) prendraient. Heureusement, nous nous y  sommes pris avec assez de temps à l'avance. Généralement, j'ai eu le sentiment que nous n'avions pas assez de temps pour ce projet pendant ce quadrimestre, je pense que ce sentiment est partagé par les autres groupes. Cela dit, nous sommes arrivés à finir le projet donc ce sentiment n'était pas justifié.
 
-2) J'ai continuellement sous-estimé le temps que chaque objectifs (interface graphique, debugging,...) prendraient. Heureusement, on s'est y pris avec assez de temps à l'avance. J'ai eu le sentiment que nous n'avions pas assez de temps pour ce projet pendant ce quadrimestre.
+J'ai passé des heures et des heures avec Kevin et Amélie à chercher des solutions à de dizaines de petits problèmes (lier les EventHandler aux boutons quand ceux-ci sont générés avec un for, cases ne changent pas de couleur avant le bloc (résolu par les threads), ... ). Au fur et à mesure que le code avançait, la résolution des problèmes devenait de plus en plus dur. Avoir une vue d'ensemble du code devenait trop compliqué et on devait alors résoudre ces problèmes par tâtonnement en faisant multiples essais pour chaque tentative de résolution. Nous avons résolu les problèmes une à la fois.
 
-3) Passer des heures et des heures avec Kevin et Amélie à chercher des solutions à de dizaines de petits problèmes (lier les EventHandler aux boutons quand ceux-ci sont faits avec un for, cases ne changent pas de couleur avant le bloc (résolu par les threads), ... ) Au fur et à mesure que le code avançait, la résolution des problèmes devenait de plus en plus dur, avoir une vue d'ensemble du code devenait trop compliqué et on devait alors résoudre par tâtonnement en faisant multiples essais.
-
-4) Pour finir, nous sommes arrivés à quelque chose de fonctionnel et (presque) fini. Même si quelques problèmes et détails de finition persistent, je pense que nous en sommes tous fier.
-
-5) Je trouve que le projet était très intéressant, il nous a poussé à utiliser les acquis du cours et prendre conscience des problèmes et difficultés inhérents au développement comme l'organisation, le "planning fallacy", les soirées longues quand le deadline approche,...
+Pour finir, nous sommes arrivés à quelque chose de fonctionnel et (presque) fini. Même si quelques problèmes et détails de finition persistent, je pense que nous en sommes tous fier. Je trouve que le projet était très intéressant, il nous a poussé à utiliser les acquis du cours et prendre conscience des problèmes et difficultés inhérents au développement comme l'organisation, le "planning fallacy", les soirées longues quand le deadline approche,...
