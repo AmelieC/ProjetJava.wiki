@@ -10,5 +10,5 @@ Pour utiliser notre jeu tout d'abord:
     - Ensuite le dernier paramètre "song" peut etre remplacé par "nosong" pour activer ou non la musique du jeu.
     - Une fois le jeu lancé, entrez l'adresse Ip de votre adversaire et le numero de port.
     - Placez vos navire dans la grille rouge en veillant à respecter les alignements.  
-    - Une fois tous vos navires positionnés, un defaut de code vous impose d'appuyer sur ENTER en console pour démarrer la phase de jeu.                                 
+    - Une fois tous vos navires positionnés, un defaut de code vous impose d'appuyer sur ENTER en console pour démarrer la phase de jeu. (sauf si vous avez positionné la dernière case avec la console).                               
     - La partie peut commencer!!!!
